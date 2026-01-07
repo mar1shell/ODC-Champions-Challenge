@@ -2,10 +2,10 @@
 
 ![Event](https://img.shields.io/badge/Competition-ODC%20Champions%202025-orange)
 ![Team](https://img.shields.io/badge/Team-Atlas%20Coders-purple)
-![Current Status](https://img.shields.io/badge/Status-Quarter--Finalists-blue)
-![National Rank](https://img.shields.io/badge/Morocco-Rank%20%231-brightgreen)
+![Current Status](https://img.shields.io/badge/Result-3rd%20Place%20Global%20%F0%9F%A5%89-yellow)
+![Global Rank](https://img.shields.io/badge/International%20Peaks-Rank%20%231-brightgreen)
 
-Welcome to the official repository for **Team Atlas Coders** (representing **ENSAM Casablanca**). This repo documents our journey, code submissions, and algorithms for the **Orange Digital Center Champions 2025**, a multi-stage coding competition spanning Africa and the Middle East.
+Welcome to the official repository for **Team Atlas Coders** (representing **ENSAM Casablanca**). This repo documents our journey, code submissions, and algorithms for the **Orange Digital Center Champions 2025**, where we secured a **3rd Place Podium Finish** among 357 teams from 14 countries.
 
 ## 👥 The Team
 
@@ -19,62 +19,76 @@ We are a team of three Software Engineering students from **ENSAM Casablanca**. 
 
 ## 📅 Competition Roadmap
 
-The competition is divided into four phases. This repository is organized accordingly:
+We competed in four phases, achieving **Rank #1 Globally** in both the Quarter-Finals and Semi-Finals.
 
-| Phase | Stage                       | Type          | Date         | Status       | Result                   |
-| :---- | :-------------------------- | :------------ | :----------- | :----------- | :----------------------- |
-| **1** | **National Qualifications** | Optimization  | Dec 4, 2025  | ✅ Completed | **Rank #1 (Morocco)** 🏆 |
-| **2** | **Quarter-Finals**          | AI Contest    | Dec 10, 2025 | 🔜 Upcoming  | _Qualified_              |
-| **3** | **Semi-Finals**             | Coding Escape | Dec 11, 2025 | 🔒 Locked    | _Pending_                |
-| **4** | **Grand Final**             | Clash of Code | Dec 11, 2025 | 🔒 Locked    | _Pending_                |
+| Phase | Stage                       | Type          | Date         | Status       | Result                    |
+| :---- | :-------------------------- | :------------ | :----------- | :----------- | :------------------------ |
+| **1** | **National Qualifications** | Optimization  | Dec 4, 2025  | ✅ Completed | **Rank #1 (Morocco)** 🏆  |
+| **2** | **Quarter-Finals**          | AI Contest    | Dec 10, 2025 | ✅ Completed | **Rank #1 (Global)** 🥇   |
+| **3** | **Semi-Finals**             | Coding Escape | Dec 11, 2025 | ✅ Completed | **Rank #1 (Global)** 🥇   |
+| **4** | **Grand Final**             | Clash of Code | Dec 11, 2025 | ✅ Completed | **3rd Place (Podium)** 🥉 |
 
 ---
 
 ## 📂 Phase 1: National Qualifications (Optimization)
 
-**Achievement:** We secured **1st Place in Morocco** with a score of **5,414,432** and 100% completion, qualifying us to represent our country against 13 other nations.
+**Achievement:** We secured **1st Place in Morocco** (and 4th globally) with a score of **5,414,432** and 100% completion.
 
 ### The Challenge
 
-- **Format:** 7-Hour Optimization Marathon.
-- **Problem:** Design a transport system to guide waves of astronauts to specific buildings on a lunar map while managing limited resources (tubes, teleporters, pods).
-- **Scoring:** Based on delivery speed and population balancing across buildings.
+- **Format:** 6-Hour Optimization Marathon.
+- **Problem:** Design a transport system to guide waves of astronauts to specific buildings on a lunar map while managing limited resources.
+- **Scoring:** Based on delivery speed and population balancing.
 
 ### Solution Overview
 
-You can find the code for this phase in the `/national-phase` directory.
+Located in: `/national-phase`
 
-- **Strategy:** [e.g., Greedy Algorithm / Simulated Annealing / Graph Traversal]
-- **Key Insight:** We focused heavily on the "Population Balancing" multiplier to maximize our score rather than just pure speed.
+- **Strategy:** We implemented a heuristic approach to prioritize high-scoring delivery routes while maintaining strict resource constraints.
+- **Key Insight:** Focusing on the "Population Balancing" multiplier yielded higher returns than pure speed.
 
 ---
 
-## 📂 Phase 2: Quarter-Finals (AI Contest) - _Upcoming_
+## 📂 Phase 2: Quarter-Finals (AI Contest)
 
-- **Date:** December 10, 2025
+**Achievement:** We achieved **Rank #1 Worldwide** on the leaderboard against 13 other nations.
+
+### The Challenge
+
 - **Format:** Artificial Intelligence / Bot Programming.
-- **System:** TrueSkill ranking.
-- **Goal:** Reach the Top 8 to qualify for Semi-Finals.
+- **System:** Multiplayer colonization game using TrueSkill ranking.
+- **Goal:** Colonize planets efficiently while disrupting opponent strategies.
 
-_(Code and write-ups will be added here after the event.)_
+### Solution Overview
 
----
+Located in: `/quarterfinals`
 
-## 📂 Repository Structure
-
-```bash
-.
-├── national-phase/         # Solutions for the Optimization Contest
-│   ├── attempts/           # Heuristic attempts
-│   └── final_submission/   # The winning Java code
-├── quarterfinals/          # (Coming Soon) AI Bot Code
-├── semifinals/             # (Coming Soon) Coding Escape solutions
-├── assets/                 # Problem statements, screenshots, maps
-└── README.md
-```
+- **Strategy:** We developed a bot using [Game Theory / Minimax / Greedy Search] to predict opponent moves and secure key planetary resources early in the game loop.
 
 ---
 
-<p align="center">
-  made with ❤️ by mar1shell
-</p>
+## 📂 Phase 3: Semi-Finals (Coding Escape)
+
+**Achievement:** We achieved **Rank #1 Worldwide** in this collaborative puzzle phase.
+
+### The Challenge
+
+- **Format:** Coding Escape (Logic, Cryptography, and Debugging).
+- **Goal:** Investigate a spaceship accident by solving logic puzzles and decrypting logs under time pressure.
+
+_**Note:** This phase was conducted entirely within the online IDE environment. No source code was exported or saved locally._
+
+---
+
+## 📂 Phase 4: Grand Final (Clash of Code)
+
+**Achievement:** We secured **3rd Place Overall** in the competition.
+
+### The Challenge
+
+- **Format:** Clash of Code (Speed Programming).
+- **Goal:** Solve short algorithmic problems faster than opponents (Shortest mode, Reverse engineering, etc.).
+
+_**Note:** This phase consisted of multiple rapid-fire challenges. Due to the high-speed format, individual solution codes were not archived._
+
+---
